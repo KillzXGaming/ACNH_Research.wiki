@@ -34,10 +34,10 @@ Select the material of your model and go to the shader options tab
 
 These options will determine what channel to use as labeled like material_select_EFFECT_channel.
 
-0 = Red
-1 = Green
-2 = Blue
-3 = Alpha
+* 0 = Red
+* 1 = Green
+* 2 = Blue
+* 3 = Alpha
 
 Note not all types are used and may default to 0. Metalness is often used for the red channel.
 
@@ -45,9 +45,9 @@ Select the mix texture. Notice how the channels look like.
 
 ![](https://i.imgur.com/HK37I3x.png)
 
-Red channel is black. If this object was metal then it would be white.
-Green is ambient occlusion. 
-Blue is roughness.
+* Red channel is black. If this object was metal then it would be white.
+* Green is ambient occlusion. 
+* Blue is roughness.
 
 Keep in mind the game still uses alpha for roughness as I showed in the options.
 
